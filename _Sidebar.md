@@ -1,5 +1,8 @@
 General
 
+[Home](https://github.com/southoz/RetroOZ/wiki)
+
+
 Emulators
 
 Arcade
