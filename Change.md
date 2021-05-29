@@ -32,3 +32,13 @@
 - Update Return to Castle Wolfenstein Controls to support Zoom and FOV thanks to jimfaker
 - Remove ability to start broken Scummvm binary
 - Add 7z to PCEngine Extensions thanks to jimfaker
+
+### Update 0.45
+- Add PICO-8 (To exit from splore select a downloaded game, press SDL 13, select "Options" and select "Shutdown Pico-8") thanks to onionsaregross aka RetroGameCorps aka work on ArkOS version.
+- Add Shovel Knight Treasure Trove thanks to JohnnyonFlame https://github.com/JohnnyonFlame - See Russ's video https://www.youtube.com/watch?v=USL65vAOfbk only adding the shovelknight folder.
+- Add Return to Castle Wolfenstien thanks to wihogfan viewtopic.php?p=328374#p328374 and JohnnyonFlame https://github.com/JohnnyonFlame
+- Add additional extensions to es_systems.cfg thanks to CISKO
+- Add Last Game, Favorites and All Games logos for Retrooz Theme
+- Add Wide mode for Dreamcast Retrorun32 and Retrorun
+- Add Video support to SDL for armhf and arm64 thanks to AreaScout
+- Reverted to "broken" Vulkan Video driver and Kernel due to better GLES support.
