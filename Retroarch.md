@@ -133,6 +133,7 @@
 ```bash
 input_enable_hotkey_btn = "12"
 input_exit_emulator_btn = "13"
+input_fps_toggle_btn = "14"
 input_load_state_btn = "16"
 input_menu_toggle_btn = "2"
 input_osk_toggle_btn = "3"
