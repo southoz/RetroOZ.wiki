@@ -22,8 +22,8 @@
 * A0+ - Left X Axis plus (Right)
 * A1- - Left Y Axis minus (Up)
 * A1+ - Left Y Axis plus (Down)
-* A4- - Right X Axis minus (Left)
-* A4+ - Right X Axis plus (Right)
+* A2- - Right X Axis minus (Left)
+* A2+ - Right X Axis plus (Right)
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
 ### Hotkeys in combination with 12 (Select)
@@ -46,7 +46,12 @@
 ## RGB10 Max - Top
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
 ## Retroarch configuration file retroarch.cfg
-
+input_enable_hotkey_btn = "12"
+input_exit_emulator_btn = "13"
+input_load_state_btn = "16"
+input_menu_toggle_btn = "2"
+input_osk_toggle_btn = "3"
+input_pause_toggle_btn = "7"
 input_player1_a_btn = "1"  
 input_player1_b_btn = "0"
 input_player1_down_btn = "9"
@@ -60,4 +65,22 @@ input_player1_l_y_plus_axis = "+1"
 input_player1_left_btn = "10"
 input_player1_r2_btn = "7"
 input_player1_r3_btn = "16"
+input_player1_r_btn = "5"
+input_player1_r_x_minus_axis = "-2"
+input_player1_r_x_plus_axis = "+2"
+input_player1_r_y_minus_axis = "-3"
+input_player1_r_y_plus_axis = "+3"
+input_player1_right_btn = "11"
+input_player1_select_btn = "12"
+input_player1_start_btn = "13"
+input_player1_up_btn = "8"
+input_player1_x_btn = "2"
+input_player1_y_btn = "3"
+input_rewind_btn = "4"
+input_save_state_btn = "17"
+input_screenshot_btn = "15"
+input_state_slot_decrease_btn = "0"
+input_state_slot_increase_btn = "1"
+input_toggle_fast_forward_btn = "5"
+input_toggle_slowmotion_btn = "6"
 
