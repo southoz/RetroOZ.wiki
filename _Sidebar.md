@@ -3,7 +3,7 @@
 * [Buttons](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
 * [Emulationstation](https://github.com/southoz/RetroOZ/wiki/Emulationstation)
 ### Emulators
-[Retroarch](https://github.com/southoz/RetroOZ/wiki/Retroarch)
+* [Retroarch](https://github.com/southoz/RetroOZ/wiki/Retroarch)
 ### Arcade
 ### Consoles
 ### Handhelds
