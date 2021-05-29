@@ -1,1 +1,1 @@
-Controls
+OGAGE Page for device wide hotkeys
