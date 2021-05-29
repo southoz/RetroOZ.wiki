@@ -1,10 +1,9 @@
 
-# Controls
-
-## Odroid Go Super
-
-
-## RGB10 Max Native
+## Controls
+### Odroid Go Super
 
 
-## RGB10 Max Top
+### RGB10 Max - Native
+
+
+### RGB10 Max - Top
