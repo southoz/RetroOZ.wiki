@@ -3,10 +3,11 @@
 - Add English, Japanese, Spanish, French, German and Italian language options for retrorun32 and retrorun32-wide - thanks to Jetup
 - Add nxegngine-evo for fullscreen Cavestory - thanks to Desbaratat
 - Add FCEUMM NES Emulator - thanks to Maxpain
+- Update AM2R deadzone settings to better support RGB10 Max
+- Update Blood Controls (finally) - special thanks to Jimfaker
 - Fix Sonic Ports performance issue after kernel update - thanks to carlospixel
 - Fix Fullscreen Volume Display
-- Update AM2R deadzone
-- Update Blood Controls (finally) - special thanks to Jimfaker
+
 
 ### Update 0.47
 - Fix Scummvm standalone not loading.
