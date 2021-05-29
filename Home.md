@@ -49,57 +49,41 @@
 
 *Note the majority of the software is compiled modified with the adaption of the go2 library display headers provided by OtherCrashOverride - https://github.com/OtherCrashOverride/libgo2
 
-[b]Instructions[/b]
+###Instructions
 In General, most of the requirements and instructions are the same as ArkOS. I recommend the following.
- - Russ's videos (RetroGameCorps) at https://www.youtube.com/channel/UCoZQiN0o7f36H7PaW4fVhFw
- - Russ's website https://retrogamecorps.com/rg351/
- - Christians Wiki - https://github.com/christianhaitian/arkos/wiki
- - /roms/ports/gamelist.xml is a good example of using videos, images and marquees. 
+*  Russ's videos (RetroGameCorps) at https://www.youtube.com/channel/UCoZQiN0o7f36H7PaW4fVhFw
+*  Russ's website https://retrogamecorps.com/rg351/
+*  Christians Wiki - https://github.com/christianhaitian/arkos/wiki
+*  /roms/ports/gamelist.xml is a good example of using videos, images and marquees. 
  
 [b]Bios Files[/b]
  - Christians Wiki - https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information
 
-[b]Emulator Notes[/b]
-AmigaCD32 - Uses Amiberry and will automatically change out a UAE file for WHDLOAD formatted ROMs vs CD Formatted Roms.
-Atari 800 / 5200/ EGS - Updates retroarch.cfg dynamically on emulator start.
-Daphne - Label directories as as [Daphne Game Name].daphne eg lair.daphnefor better emulationstation support
-Dosbox - Folder name updated to pc 
-
-[b]Ports Notes[/b]
-Doom - Shareware Version Included
-Duke3D - Shareware Version Included
-OpenBor - Open Beats of Rage Included
-PICO-8 - Copy the files from the Raspberry Pi version into /roms/pico-8
-Quake II - Updated to yquake2 as retroarch was crashing after the quake2 console loaded.
-ScummVM - Label Directories as [ScummVM Game Name].scummvm eg tentacle.scummvm for better emulationstation support direct loading after the game has been added to the INI file.
-Shovel Knight - Copy the shovelknight folder from the Linux release to /roms/port/ports
-Super Mario 64 Port - Use the ArkOS generated files except for the directories "configuration" and "controller"
-Wolfenstein 3D - Shareware Version Included
 
 [b]The List[/b]
-- Move Sleep from SDL 13 to SDL 12
-- Skyscraper Support 
-- PPSSPP Go Controls and PPSSPP Controls in General. - [url]https://forum.odroid.com/viewtopic.php?p=326851&sid=e0dbf4514a350952b99880ac90843c60#p326851[/url]
-- Swap LZDoom select and cancel menu buttons.
-- Map DPad to Left Stick in BOR.
-- Update Retroarch to 1.9.1/3
-- OTA Updates
-- File Manager - DingusCommander compiled with controls popup menu not being displayed
-- Web Interface
-- Save game locations.
+* Move Sleep from SDL 13 to SDL 12
+* Skyscraper Support 
+* PPSSPP Go Controls and PPSSPP Controls in General. - https://forum.odroid.com/viewtopic.php?p=326851&sid=e0dbf4514a350952b99880ac90843c60#p326851
+* Swap LZDoom select and cancel menu buttons.
+* Map DPad to Left Stick in BOR.
+* Update Retroarch to 1.9.1/3
+* OTA Updates
+* File Manager - DingusCommander compiled with controls popup menu not being displayed
+* Web Interface
+* Save game locations.
 
-[b]Under Review[/b]
-- Add Rom hacks to emulationstation (Suggestion is to use categories and manually inject hacks).
--- Genesis Hacks
--- Gameboy Hacks
--- Gameboy Color Hacks
--- Gamegear Hacks
--- Gameboy Advance Hacks
--- Nintendo NES Hacks
--- SNES Hacks 
+### Under Review
+* Add Rom hacks to emulationstation (Suggestion is to use categories and manually inject hacks).
+> * Genesis Hacks
+> * Gameboy Hacks
+> * Gameboy Color Hacks
+> * Gamegear Hacks
+> * Gameboy Advance Hacks
+> * Nintendo NES Hacks
+> * SNES Hacks 
 
-[b]Issues[/b]
-- When there is a large number of video snaps there will be a few second pause on boot as there are indexed for the screensaver
-- Rare- No Audio  (restart emulation)
-- Rare - Plymouth continue in background after emulationstation has loaded - generally caused by disk scans
-- Bug with the realtek rtl8821CU driver - [url]https://github.com/brektrou/rtl8821CU/issues/23[/url] - Tripped using a wireless mesh with a Single SSID and multiple BBSIDs (reboot)
+### Issues
+* When there is a large number of video snaps there will be a few second pause on boot as there are indexed for the screensaver
+* Rare- No Audio  (restart emulation)
+* Rare - Plymouth continue in background after emulationstation has loaded - generally caused by disk scans
+* Bug with the realtek rtl8821CU driver - [url]https://github.com/brektrou/rtl8821CU/issues/23[/url] - Tripped using a wireless mesh with a Single SSID and multiple BBSIDs (reboot)
