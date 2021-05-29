@@ -5,20 +5,20 @@
 * Onedrive - TBA
 
 ### Updates
-* 0.48 Update for 0.47 [url]https://forum.odroid.com/viewtopic.php?p=329269#p329269[/url]
-* 0.47 Update for 0.46 [url]https://forum.odroid.com/viewtopic.php?p=328920#p328920[/url]
-* 0.46 Update for 0.45 [url]https://forum.odroid.com/viewtopic.php?p=328804#p328804[/url]
-* 0.45 Update for 0.44 [url]https://forum.odroid.com/viewtopic.php?p=328571#p328571[/url]
-* 0.44 Update for 0.43 [url]https://forum.odroid.com/viewtopic.php?p=327423#p327423[/url]
-* 0.43 Update for 0.42 [url]https://forum.odroid.com/viewtopic.php?p=326991#p326991[/url]
-* 0.42 Update for 0.41 [url]https://forum.odroid.com/viewtopic.php?p=326825#p326825[/url]
-* 0.41 Update for 0.40 [url]https://forum.odroid.com/viewtopic.php?p=326429#p326429[/url]
-* 0.40 Update for 0.39 [url]https://forum.odroid.com/viewtopic.php?p=326307#p326307[/url]
-* 0.39 Update for 0.38 [url]https://forum.odroid.com/viewtopic.php?p=325929#p325929[/url]
-* 0.38 Update for 0.37 [url]https://forum.odroid.com/viewtopic.php?p=325886#p325886[/url]
-* 0.37 Update for 0.36 [url]https://forum.odroid.com/viewtopic.php?p=325041#p325041[/url]
-* 0.36 Update for 0.34 [url]https://forum.odroid.com/viewtopic.php?p=324885#p324885[/url]
-* 0.34 Update for 0.33 [url]https://forum.odroid.com/viewtopic.php?p=324321#p324321[/url]
+* 0.48 Update for 0.47 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=329269#p329269)
+* 0.47 Update for 0.46 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=328920#p328920)
+* 0.46 Update for 0.45 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=328804#p328804)
+* 0.45 Update for 0.44 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=328571#p328571)
+* 0.44 Update for 0.43 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=327423#p327423)
+* 0.43 Update for 0.42 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=326991#p326991)
+* 0.42 Update for 0.41 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=326825#p326825)
+* 0.41 Update for 0.40 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=326429#p326429)
+* 0.40 Update for 0.39 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=326307#p326307)
+* 0.39 Update for 0.38 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=325929#p325929)
+* 0.38 Update for 0.37 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=325886#p325886)
+* 0.37 Update for 0.36 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=325041#p325041)
+* 0.36 Update for 0.34 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=324885#p324885)
+* 0.34 Update for 0.33 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=324321#p324321)
 
 ### Features
 * Platform and Ports similar to ArkOS
