@@ -1,6 +1,6 @@
 ### General
-[Home](https://github.com/southoz/RetroOZ/wiki)
-[Buttons](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
+* [Home](https://github.com/southoz/RetroOZ/wiki)
+* [Buttons](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
 ### Emulators
 [Retroarch](https://github.com/southoz/RetroOZ/wiki/Retroarch)
 ### Arcade
