@@ -49,7 +49,7 @@
 
 *Note the majority of the software is compiled modified with the adaption of the go2 library display headers provided by OtherCrashOverride - https://github.com/OtherCrashOverride/libgo2
 
-###Instructions
+### Instructions
 In General, most of the requirements and instructions are the same as ArkOS. I recommend the following.
 *  Russ's videos (RetroGameCorps) at https://www.youtube.com/channel/UCoZQiN0o7f36H7PaW4fVhFw
 *  Russ's website https://retrogamecorps.com/rg351/
