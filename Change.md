@@ -13,8 +13,8 @@
 ### Update 0.47
 - Fix Scummvm standalone not loading.
 - Fix Hypseus (Daphne) analogue stick mapping thanks to MaxPain
-- Add EPICMAX Cody Theme thanks to codyv59 https://github.com/CodyV59
-- Add Full Screen Emulationstation - thanks to Christian https://github.com/christianhaitian
+- Add EPICMAX Cody Theme thanks to codyv59 [GitHub](https://github.com/CodyV59)
+- Add Full Screen Emulationstation - thanks to Christian [GitHub](https://github.com/christianhaitian)
 - Add Support for theme branding, under options, of boot logo, loading and exiting splashes for Retrooz and EPICMAX Cody themes, will default to Retrooz if theme has no branding.
 - Add Hydra Castle Labyrinth
 - Add Blood - Thanks to Kris and jimfaker for the controls
