@@ -46,6 +46,7 @@
 ## RGB10 Max - Top
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
 ## Retroarch configuration file retroarch.cfg
+```bash
 input_enable_hotkey_btn = "12"
 input_exit_emulator_btn = "13"
 input_load_state_btn = "16"
@@ -83,4 +84,5 @@ input_state_slot_decrease_btn = "0"
 input_state_slot_increase_btn = "1"
 input_toggle_fast_forward_btn = "5"
 input_toggle_slowmotion_btn = "6"
+```
 
