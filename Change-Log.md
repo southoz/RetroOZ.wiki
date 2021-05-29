@@ -1,5 +1,3 @@
-## Change Log
-
 ### Update 0.48
 - Add retrorun32-wide for widescreen dreamcast. - thanks to Russ for the push in the right direction
 - Add English, Japanese, Spanish, French, German and Italian language options for retrorun32 and retrorun32-wide - thanks to Jetup
