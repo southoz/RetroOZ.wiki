@@ -27,8 +27,7 @@
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
 
-### Hotkeys
-Hotkey is 12 (Select)
+### Hotkeys in combination with 12 (Select)
 * 0 - Save Slot -
 * 1 - Save Slot +
 * 2 - Menu
