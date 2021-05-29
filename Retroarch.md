@@ -70,7 +70,7 @@
 * A2+ - Right X Axis plus (Right)
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
-### Hotkeys in combination with 12 (Select)
+### Hotkeys in combination with 14 (Select)
 * 0 - Save Slot -
 * 1 - Save Slot +
 * 2 - Menu
@@ -79,9 +79,9 @@
 * 5 - Fast Forward (Toggle)
 * 6 - Slow Motion (Toggle)
 * 7 - Pause (Toggle)
-* 13 - Quit Retroarch
-* 14 - Show FPS
-* 15 - Take Screenshot
+* 15 - Quit Retroarch
+* 12 - Show FPS
+* 13 - Take Screenshot
 * 16 - Load State
 * 17 - Save State
 * Menu Toggle 16 + 17
