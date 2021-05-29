@@ -3,8 +3,8 @@
 [Buttons](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
 ### Emulators
 [Retroarch](https://github.com/southoz/RetroOZ/wiki/Retroarch)
-Arcade
-Consoles
-Handhelds
-Computer and Micros
-Ports
+### Arcade
+### Consoles
+### Handhelds
+### Computer and Micros
+### Ports
