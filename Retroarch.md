@@ -2,24 +2,48 @@
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
 ### General
-* 0 - B Button
-* 1 - A Button
+* 0 - B Button (Right)
+* 1 - A Button (Bottom)
+* 2 - X Button (Top)
+* 3 - Y Button (Left)
 * 4 - L1 Button
+* 5 - R1 Button
 * 6 - L2 Button
 * 7 - R2 Button
-* 9 - DPad Down
-* 10 - DPad Left
+* 8 - D-Pad Up
+* 9 - D-Pad Down
+* 10 - D-Pad Left
+* 11 - D-Pad Right
+* 12 - Select Button
+* 13 - Start Button
 * 15 - L3 Button
-* A0- - Left X Axis minus
-* A0+ - Left X Axis plus
-* A1- - Left Y Axis minus
-* A1+ - Left Y Axis plus
+* 16 - R3 Button
+* A0- - Left X Axis minus (Left)
+* A0+ - Left X Axis plus (Right)
+* A1- - Left Y Axis minus (Up)
+* A1+ - Left Y Axis plus (Down)
+* A4- - Right X Axis minus (Left)
+* A4+ - Right X Axis plus (Right)
+* A3- - Right Y Axis minus (Up)
+* A3+ - Right Y Axis plus (Down)
 
 ### Hotkeys
 Hotkey is 12 (Select)
-* 
+* 0 - Save Slot -
+* 1 - Save Slot +
+* 2 - Menu
+* 3 - On Screen Keyboard
+* 4 - Rewind (Toggle)
+* 5 - Fast Forward (Toggle)
+* 6 - Slow Motion (Toggle)
+* 7 - Pause (Toggle)
+* 13 - Quit Retroarch
+* 14 - Show FPS
+* 15 - Take Screenshot
+* 16 - Load State
+* 17 - Save State
  
-
+* Menu Toggle 15 + 16
 
 ## RGB10 Max - Native
 
@@ -40,4 +64,5 @@ input_player1_l_y_minus_axis = "-1"
 input_player1_l_y_plus_axis = "+1"
 input_player1_left_btn = "10"
 input_player1_r2_btn = "7"
+input_player1_r3_btn = "16"
 
