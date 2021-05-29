@@ -1,12 +1,14 @@
-Welcome to the RetroOZ wiki!
+### Images
+**RetroOZ WIP 0.48 - 2.27GB**
 
-### RetroOZ WIP 0.48 - 2.27GB
 * Mega - https://mega.nz/file/QzIWHBQa#9pr83zKxlf59toRPs_bpAKq8j7y9Kg7AXaXXmOlvcLc 
 * Onedrive - TBA
 
-RetroOZ WIP 0.43 - 2.47GB (16GB Image, current hardkernel kernal and graphics binaries.)
+**RetroOZ WIP 0.43 - 2.47GB (16GB Image, current hardkernel kernal and graphics binaries.)**
+
 * Mega - https://mega.nz/file/UzQhSALZ#Mo5rXeH1blegiAJMAuvGrBnkZnJT49b1dYW7dQfqmzc 
 
+### Updates
 * 0.48 Update for 0.47 [url]https://forum.odroid.com/viewtopic.php?p=329269#p329269[/url]
 * 0.47 Update for 0.46 [url]https://forum.odroid.com/viewtopic.php?p=328920#p328920[/url]
 * 0.46 Update for 0.45 [url]https://forum.odroid.com/viewtopic.php?p=328804#p328804[/url]
@@ -22,30 +24,28 @@ RetroOZ WIP 0.43 - 2.47GB (16GB Image, current hardkernel kernal and graphics bi
 * 0.36 Update for 0.34 [url]https://forum.odroid.com/viewtopic.php?p=324885#p324885[/url]
 * 0.34 Update for 0.33 [url]https://forum.odroid.com/viewtopic.php?p=324321#p324321[/url]
 
--Platform and Ports similar to ArkOS
--FAT32 Partition (expands on First boot after being prompted, can take a few minutes) 
--Overclocking up to 1512Mhz [url]https://forum.odroid.com/viewtopic.php?p=326429#p326429[/url]
--Additional Wireless Adapter Support 
--RetroOZ Synthwave Retro Theme
--Bezels for Console and HandHeld Retroarch Cores
--Shaders for Handheld Retroarch Cores
--Retrorun32 and Retrorun bit for Dreamcast, Atomiswave, Naomi, N64 and Saturn. Dreamcast widescreen hacks and cheats.
--Netplay compatible with ArkOS (Use ArkOS as host)
+### Features
+* Platform and Ports similar to ArkOS
+* FAT32 Partition (expands on First boot after being prompted, can take a few minutes) 
+* Overclocking up to 1512Mhz [url]https://forum.odroid.com/viewtopic.php?p=326429#p326429[/url]
+* Additional Wireless Adapter Support 
+* RetroOZ Synthwave Retro Theme
+* Bezels for Console and HandHeld Retroarch Cores
+* Shaders for Handheld Retroarch Cores
+* Retrorun32 and Retrorun bit for Dreamcast, Atomiswave, Naomi, N64 and Saturn. Dreamcast widescreen hacks and cheats.
+* Netplay compatible with ArkOS (Use ArkOS as host)
 
-### Sources Odroid Specific
-OtherCrashOverride - [url]https://github.com/OtherCrashOverride[/url]
-Hard Kernel - [url]https://github.com/hardkernel[/url]
-christianhaitian - [url]https://github.com/christianhaitian[/url]
-slaaminger - [url]https://github.com/slaminger[/url]
-Kris Henriksen - [url]https://github.com/krishenriksen[/url]
-
-[b]Sources General:[/b]
-mupen64plus - [url]https://github.com/mupen64plus[/url]
-ScummVM - [url]https://github.com/scummvm[/url]
-Rubberduckycooly - [url]https://github.com/Rubberduckycooly/[/url]
-yquake2 - [url]https://github.com/yquake2/yquake2[/url]
-
-Synthwave Music - Gravity - [url]https://www.youtube.com/watch?v=D8gHFd1Slfo&t=485s[/url]
+### Sources
+* OtherCrashOverride - [url]https://github.com/OtherCrashOverride[/url]
+* Hard Kernel - [url]https://github.com/hardkernel[/url]
+* christianhaitian - [url]https://github.com/christianhaitian[/url]
+* slaaminger - [url]https://github.com/slaminger[/url]
+* Kris Henriksen - [url]https://github.com/krishenriksen[/url]
+* mupen64plus - [url]https://github.com/mupen64plus[/url]
+* ScummVM - [url]https://github.com/scummvm[/url]
+* Rubberduckycooly - [url]https://github.com/Rubberduckycooly/[/url]
+* yquake2 - [url]https://github.com/yquake2/yquake2[/url]
+* Synthwave Music - Gravity - [url]https://www.youtube.com/watch?v=D8gHFd1Slfo&t=485s[/url]
 
 *Note the majority of the software is compiled modified with the adaption of the go2 library display headers provided by OtherCrashOverride - https://github.com/OtherCrashOverride/libgo2
 
@@ -58,12 +58,6 @@ In General, most of the requirements and instructions are the same as ArkOS. I r
  
 [b]Bios Files[/b]
  - Christians Wiki - https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information
-
-[b]Controls[/b]
- - Updated to Odroid-Go Super Gamepad
- - Individual Core / Emulator / Port Controls WIP
-[attachment=0]RetroOZ Controls WIP 0.41.pdf[/attachment]
-
 
 [b]Emulator Notes[/b]
 AmigaCD32 - Uses Amiberry and will automatically change out a UAE file for WHDLOAD formatted ROMs vs CD Formatted Roms.
