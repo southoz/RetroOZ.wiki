@@ -59,7 +59,7 @@
 - Emulationstation screenscraper.fr API key update
 - DeviloutionX / Diablo Right Stick Mouse Support
 - Retrorun Controls Split L1/L2 R1/R2 as separate options for more granular controls.
--- Move Dreamcast Triggers to Shoulder Buttons
--- Move N64 Z button to Left Sholder and L Button to Left Trigger
--- Map Saturn DPad to Left Stick for better control in 2D Fighters and Shoot em ups
+> - Move Dreamcast Triggers to Shoulder Buttons
+> - Move N64 Z button to Left Sholder and L Button to Left Trigger
+> - Map Saturn DPad to Left Stick for better control in 2D Fighters and Shoot em ups
 - Super Mario 64 Port gamecontrollers.txt fix.
