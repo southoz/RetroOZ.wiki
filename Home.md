@@ -4,10 +4,6 @@
 * Mega - https://mega.nz/file/QzIWHBQa#9pr83zKxlf59toRPs_bpAKq8j7y9Kg7AXaXXmOlvcLc 
 * Onedrive - TBA
 
-**RetroOZ WIP 0.43 - 2.47GB (16GB Image, current hardkernel kernal and graphics binaries.)**
-
-* Mega - https://mega.nz/file/UzQhSALZ#Mo5rXeH1blegiAJMAuvGrBnkZnJT49b1dYW7dQfqmzc 
-
 ### Updates
 * 0.48 Update for 0.47 [url]https://forum.odroid.com/viewtopic.php?p=329269#p329269[/url]
 * 0.47 Update for 0.46 [url]https://forum.odroid.com/viewtopic.php?p=328920#p328920[/url]
