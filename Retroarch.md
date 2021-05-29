@@ -26,7 +26,6 @@
 * A4+ - Right X Axis plus (Right)
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
-
 ### Hotkeys in combination with 12 (Select)
 * 0 - Save Slot -
 * 1 - Save Slot +
@@ -41,14 +40,11 @@
 * 15 - Take Screenshot
 * 16 - Load State
 * 17 - Save State
- 
 * Menu Toggle 15 + 16
-
 ## RGB10 Max - Native
-
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
 ## RGB10 Max - Top
-
+![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
 ## Retroarch configuration file retroarch.cfg
 
 input_player1_a_btn = "1"  
