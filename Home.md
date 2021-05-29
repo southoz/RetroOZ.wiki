@@ -56,11 +56,11 @@ In General, most of the requirements and instructions are the same as ArkOS. I r
 *  Christians Wiki - https://github.com/christianhaitian/arkos/wiki
 *  /roms/ports/gamelist.xml is a good example of using videos, images and marquees. 
  
-[b]Bios Files[/b]
+### Bios Files
  - Christians Wiki - https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information
 
 
-[b]The List[/b]
+### The List
 * Move Sleep from SDL 13 to SDL 12
 * Skyscraper Support 
 * PPSSPP Go Controls and PPSSPP Controls in General. - https://forum.odroid.com/viewtopic.php?p=326851&sid=e0dbf4514a350952b99880ac90843c60#p326851
