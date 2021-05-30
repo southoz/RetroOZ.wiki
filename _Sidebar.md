@@ -1,6 +1,6 @@
 ## General
 * [Home](https://github.com/southoz/RetroOZ/wiki)
-* [Buttons](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
+* [Device Hotkeys](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
 * [Options](https://github.com/southoz/RetroOZ/wiki/Options)
 * [Change Log](https://github.com/southoz/RetroOZ/wiki/Change-Log)
 ## Emulationstation
