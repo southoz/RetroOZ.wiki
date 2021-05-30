@@ -27,10 +27,10 @@
 * A2+ - Right X Axis plus (Right)
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
-### Hotkeys in combination with 12 (Select)
-* 0 - Save Slot -
-* 1 - Save Slot +
-* 2 - Menu
+### Top Menu
+* 0 - Select
+* 12 - Start Screensaver
+* 13 - Menu
 * 3 - On Screen Keyboard
 * 4 - Rewind (Toggle)
 * 5 - Fast Forward (Toggle)
