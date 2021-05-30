@@ -2,32 +2,6 @@
 ***
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
-### Top Menu
-* 0 (A Button) - Select
-* 2 (X Button) - Random
-* 6 (L2 Button) - Page Up
-* 7 (R2 Button) - Page Down
-* 8 (D-Pad Up) - Up
-* 9 (D-Pad Down) - Down
-* 10 (D-Pad Left) - Left
-* 11 (D-Pad Right) - Right
-* 12 (Start Button) - Start Screensaver
-* 13 (Select Button) - Main Menu
-### Category Menu
-* 0 (A Button) - Launch
-* 1 (B Button) - Back
-* 2 (X Button) - Random
-* 3 (Y Button) - Favorite Toggle
-* 4 (L1 Button) - Previous Category
-* 5 (R2 Button) - Next Category
-* 6 (L2 Button) - Page Up
-* 7 (R2 Button) - Page Down
-* 8 (D-Pad Up) - Up
-* 9 (D-Pad Down) - Down
-* 10 (D-Pad Left) - Left
-* 11 (D-Pad Right) - Right
-* 12 (Start Button) - Options
-* 13 (Select Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
@@ -53,35 +27,24 @@
 * A2+ - Right X Axis plus (Right)
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
+### Hotkeys in combination with 12 (Select)
+* 0 - Save Slot -
+* 1 - Save Slot +
+* 2 - Menu
+* 3 - On Screen Keyboard
+* 4 - Rewind (Toggle)
+* 5 - Fast Forward (Toggle)
+* 6 - Slow Motion (Toggle)
+* 7 - Pause (Toggle)
+* 13 - Quit Retroarch
+* 14 - Show FPS
+* 15 - Take Screenshot
+* 16 - Load State
+* 17 - Save State
+* Menu Toggle 15 + 16
 ***
 ## RGB10 Max - Native
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
-### Top Menu
-* 0 (A Button) - Select
-* 2 (X Button) - Random
-* 6 (L2 Button) - Page Up
-* 7 (R2 Button) - Page Down
-* 8 (D-Pad Up) - Up
-* 9 (D-Pad Down) - Down
-* 10 (D-Pad Left) - Left
-* 11 (D-Pad Right) - Right
-* 14 (Start Button) - Start Screensaver
-* 15 (Select Button) - Main Menu
-### Category Menu
-* 0 (A Button) - Launch
-* 1 (B Button) - Back
-* 2 (X Button) - Random
-* 3 (Y Button) - Favorite Toggle
-* 4 (L1 Button) - Previous Category
-* 5 (R2 Button) - Next Category
-* 6 (L2 Button) - Page Up
-* 7 (R2 Button) - Page Down
-* 8 (D-Pad Up) - Up
-* 9 (D-Pad Down) - Down
-* 10 (D-Pad Left) - Left
-* 11 (D-Pad Right) - Right
-* 14 (Start Button) - Options
-* 15 (Select Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
@@ -107,35 +70,24 @@
 * A2+ - Right X Axis plus (Right)
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
+### Hotkeys in combination with 14 (Select)
+* 0 - Save Slot -
+* 1 - Save Slot +
+* 2 - Menu
+* 3 - On Screen Keyboard
+* 4 - Rewind (Toggle)
+* 5 - Fast Forward (Toggle)
+* 6 - Slow Motion (Toggle)
+* 7 - Pause (Toggle)
+* 15 - Quit Retroarch
+* 12 - Show FPS
+* 13 - Take Screenshot
+* 16 - Load State
+* 17 - Save State
+* Menu Toggle 16 + 17
 ***
 ## RGB10 Max - Top
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
-### Top Menu
-* 0 (A Button) - Select
-* 2 (X Button) - Random
-* 6 (L2 Button) - Page Up
-* 7 (R2 Button) - Page Down
-* 8 (D-Pad Up) - Up
-* 9 (D-Pad Down) - Down
-* 10 (D-Pad Left) - Left
-* 11 (D-Pad Right) - Right
-* 12 (Start Button) - Start Screensaver
-* 13 (Select Button) - Main Menu
-### Category Menu
-* 0 (A Button) - Launch
-* 1 (B Button) - Back
-* 2 (X Button) - Random
-* 3 (Y Button) - Favorite Toggle
-* 4 (L1 Button) - Previous Category
-* 5 (R2 Button) - Next Category
-* 6 (L2 Button) - Page Up
-* 7 (R2 Button) - Page Down
-* 8 (D-Pad Up) - Up
-* 9 (D-Pad Down) - Down
-* 10 (D-Pad Left) - Left
-* 11 (D-Pad Right) - Right
-* 12 (Start Button) - Options
-* 13 (Select Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
@@ -161,39 +113,60 @@
 * A2+ - Right X Axis plus (Right)
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
+### Hotkeys in combination with 12 (Select)
+* 0 - Save Slot -
+* 1 - Save Slot +
+* 2 - Menu
+* 3 - On Screen Keyboard
+* 4 - Rewind (Toggle)
+* 5 - Fast Forward (Toggle)
+* 6 - Slow Motion (Toggle)
+* 7 - Pause (Toggle)
+* 13 - Quit Retroarch
+* 14 - Show FPS
+* 15 - Take Screenshot
+* 16 - Load State
+* 17 - Save State
+* Menu Toggle 16 + 17
 ***
-## Emulationstation Input file es_input.cfg
+## Retroarch configuration file retroarch.cfg
 ```bash
-  <inputConfig type="joystick" deviceName="GO-Super Gamepad" deviceGUID="190000004b4800000011000000010000">
-    <input name="a" type="button" id="1" value="1"/>
-    <input name="b" type="button" id="0" value="1"/>
-    <input name="down" type="button" id="9" value="1"/>
-    <input name="hotkeyenable" type="button" id="14" value="1"/>
-    <input name="left" type="button" id="10" value="1"/>
-    <input name="leftanalogdown" type="axis" id="1" value="1"/>
-    <input name="leftanalogleft" type="axis" id="0" value="-1"/>
-    <input name="leftanalogright" type="axis" id="0" value="1"/>
-    <input name="leftanalogup" type="axis" id="1" value="-1"/>
-    <input name="leftshoulder" type="button" id="4" value="1"/>
-    <input name="leftthumb" type="button" id="15" value="1"/>
-    <input name="lefttrigger" type="button" id="6" value="1"/>
-    <input name="right" type="button" id="11" value="1"/>
-    <input name="rightanalogdown" type="axis" id="3" value="1"/>
-    <input name="rightanalogleft" type="axis" id="2" value="-1"/>
-    <input name="rightanalogright" type="axis" id="2" value="1"/>
-    <input name="rightanalogup" type="axis" id="3" value="-1"/>
-    <input name="rightshoulder" type="button" id="5" value="1"/>
-    <input name="rightthumb" type="button" id="16" value="1"/>
-    <input name="righttrigger" type="button" id="7" value="1"/>
-    <input name="select" type="button" id="12" value="1"/>
-    <input name="start" type="button" id="14" value="1"/>
-    <input name="up" type="button" id="8" value="1"/>
-    <input name="x" type="button" id="2" value="1"/>
-    <input name="y" type="button" id="3" value="1"/>
-    <input name="pageup" type="button" id="6" value="1"/>
-    <input name="pagedown" type="button" id="7" value="1"/>
-    <input name="hotkeyenable" type="key" id="12" value="1"/>
-    <input name="prtscn" type="button" id="17" value="1"/>
-  </inputConfig>
+input_enable_hotkey_btn = "12"
+input_exit_emulator_btn = "13"
+input_fps_toggle_btn = "14"
+input_load_state_btn = "16"
+input_menu_toggle_btn = "2"
+input_osk_toggle_btn = "3"
+input_pause_toggle_btn = "7"
+input_player1_a_btn = "1"  
+input_player1_b_btn = "0"
+input_player1_down_btn = "9"
+input_player1_l2_btn = "6"
+input_player1_l3_btn = "15"
+input_player1_l_btn = "4"
+input_player1_l_x_minus_axis = "-0"
+input_player1_l_x_plus_axis = "+0"
+input_player1_l_y_minus_axis = "-1"
+input_player1_l_y_plus_axis = "+1"
+input_player1_left_btn = "10"
+input_player1_r2_btn = "7"
+input_player1_r3_btn = "16"
+input_player1_r_btn = "5"
+input_player1_r_x_minus_axis = "-2"
+input_player1_r_x_plus_axis = "+2"
+input_player1_r_y_minus_axis = "-3"
+input_player1_r_y_plus_axis = "+3"
+input_player1_right_btn = "11"
+input_player1_select_btn = "12"
+input_player1_start_btn = "13"
+input_player1_up_btn = "8"
+input_player1_x_btn = "2"
+input_player1_y_btn = "3"
+input_rewind_btn = "4"
+input_save_state_btn = "17"
+input_screenshot_btn = "15"
+input_state_slot_decrease_btn = "0"
+input_state_slot_increase_btn = "1"
+input_toggle_fast_forward_btn = "5"
+input_toggle_slowmotion_btn = "6"
 ```
-
