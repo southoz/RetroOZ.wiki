@@ -2,6 +2,32 @@
 ***
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
+### Top Menu
+* 0 (A Button) - Select
+* 2 (X Button) - Random
+* 6 (L2 Button) - Page Up
+* 7 (R2 Button) - Page Down
+* 8 (D-Pad Up) - Up
+* 9 (D-Pad Down) - Down
+* 10 (D-Pad Left) - Left
+* 11 (D-Pad Right) - Right
+* 12 (Start Button) - Start Screensaver
+* 13 (Select Button) - Main Menu
+### Category Menu
+* 0 (A Button) - Launch
+* 1 (B Button) - Back
+* 2 (X Button) - Random
+* 3 (Y Button) - Favorite Toggle
+* 4 (L1 Button) - Previous Category
+* 5 (R2 Button) - Next Category
+* 6 (L2 Button) - Page Up
+* 7 (R2 Button) - Page Down
+* 8 (D-Pad Up) - Up
+* 9 (D-Pad Down) - Down
+* 10 (D-Pad Left) - Left
+* 11 (D-Pad Right) - Right
+* 12 (Start Button) - Options
+* 13 (Select Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
@@ -27,21 +53,6 @@
 * A2+ - Right X Axis plus (Right)
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
-### Top Menu
-* 0 - Select
-* 12 - Start Screensaver
-* 13 - Menu
-* 3 - On Screen Keyboard
-* 4 - Rewind (Toggle)
-* 5 - Fast Forward (Toggle)
-* 6 - Slow Motion (Toggle)
-* 7 - Pause (Toggle)
-* 13 - Quit Retroarch
-* 14 - Show FPS
-* 15 - Take Screenshot
-* 16 - Load State
-* 17 - Save State
-* Menu Toggle 15 + 16
 ***
 ## RGB10 Max - Native
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
