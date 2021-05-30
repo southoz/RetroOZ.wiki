@@ -4,6 +4,8 @@
 * [Emulationstation](https://github.com/southoz/RetroOZ/wiki/Emulationstation)
 * [Options](https://github.com/southoz/RetroOZ/wiki/Options)
 * [Change Log](https://github.com/southoz/RetroOZ/wiki/Change-Log)
+### Emulationstation
+* [Controls](https://github.com/southoz/RetroOZ/wiki/Emulationstation-Controls)
 ### Emulators
 * [Retroarch](https://github.com/southoz/RetroOZ/wiki/Retroarch)
 ### Arcade
