@@ -3,20 +3,17 @@
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
 ### Hotkey - 17
-* 0 (A Button) - Launch
-* 1 (B Button) - Back
-* 2 (X Button) - Random
-* 3 (Y Button) - Favorite Toggle
-* 4 (L1 Button) - Previous Category
-* 5 (R2 Button) - Next Category
-* 6 (L2 Button) - Page Up
-* 7 (R2 Button) - Page Down
-* 8 (D-Pad Up) - Up
-* 9 (D-Pad Down) - Down
-* 10 (D-Pad Left) - Left
-* 11 (D-Pad Right) - Right
-* 12 (Start Button) - Options
-* 13 (Select Button) - Main Menu
+* 4 (L1 Button) - Performance Normal
+* 6 (L2 Button) - Performance Max
+* 5 (R2 Button) - Wifi On
+* 7 (R2 Button) - Wifi Off
+* 8 (D-Pad Up) - Brightness Up
+* 9 (D-Pad Down) - Brightness Down
+* 13 (Start) - Sleep
+* 14 - Brightness 10%
+* 15 - Brightness 50%
+* 10 (D-Pad Left) - Volume Up
+* 11 (D-Pad Right) - Volume Down
 ***
 ## RGB10 Max - Native
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
