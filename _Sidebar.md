@@ -8,6 +8,8 @@
 ## Emulators
 ### Retroarch
 * [Controls](https://github.com/southoz/RetroOZ/wiki/Retroarch-Controls)
+### Retrorun
+* [Controls](https://github.com/southoz/RetroOZ/wiki/Retrorun-Controls)
 ## Arcade
 ## Consoles
 ## Handhelds
