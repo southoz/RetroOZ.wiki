@@ -1,15 +1,16 @@
-### General
+## General
 * [Home](https://github.com/southoz/RetroOZ/wiki)
 * [Buttons](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
 * [Emulationstation](https://github.com/southoz/RetroOZ/wiki/Emulationstation)
 * [Options](https://github.com/southoz/RetroOZ/wiki/Options)
 * [Change Log](https://github.com/southoz/RetroOZ/wiki/Change-Log)
-### Emulationstation
+## Emulationstation
 * [Controls](https://github.com/southoz/RetroOZ/wiki/Emulationstation-Controls)
-### Emulators
-* [Retroarch](https://github.com/southoz/RetroOZ/wiki/Retroarch)
-### Arcade
-### Consoles
-### Handhelds
-### Computer and Micros
-### Ports
+## Emulators
+### Retroarch
+* [Controls](https://github.com/southoz/RetroOZ/wiki/Retroarch-Controls)
+## Arcade
+## Consoles
+## Handhelds
+## Computer and Micros
+## Ports
