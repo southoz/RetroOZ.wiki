@@ -15,5 +15,6 @@
 * [3DO](https://github.com/southoz/RetroOZ/wiki/3do)
 ## Handhelds
 ## Computer and Micros
+* [Amiga](https://github.com/southoz/RetroOZ/wiki/Amiga)
 ## Ports
 * [Blood](https://github.com/southoz/RetroOZ/wiki/Blood)
