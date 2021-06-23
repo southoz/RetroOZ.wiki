@@ -13,6 +13,7 @@
 ## Arcade
 ## Consoles
 * [3DO](https://github.com/southoz/RetroOZ/wiki/3do)
+* [Amiga CD32](https://github.com/southoz/RetroOZ/wiki/Amiga-CD32)
 ## Handhelds
 ## Computer and Micros
 * [Amiga](https://github.com/southoz/RetroOZ/wiki/Amiga)
