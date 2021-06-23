@@ -12,6 +12,7 @@
 * [Controls](https://github.com/southoz/RetroOZ/wiki/Retrorun-Controls)
 ## Arcade
 ## Consoles
+* [3DO](https://github.com/southoz/RetroOZ/wiki/3do)
 ## Handhelds
 ## Computer and Micros
 ## Ports
