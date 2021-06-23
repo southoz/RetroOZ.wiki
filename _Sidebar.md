@@ -17,5 +17,6 @@
 ## Handhelds
 ## Computer and Micros
 * [Amiga](https://github.com/southoz/RetroOZ/wiki/Amiga)
+* [Amstrad CPC](https://github.com/southoz/RetroOZ/wiki/Amstrad-CPC)
 ## Ports
 * [Blood](https://github.com/southoz/RetroOZ/wiki/Blood)
