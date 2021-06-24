@@ -66,7 +66,7 @@
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
 * 12 (Start Button) - Start Screensaver
-* 13 (Select Button) - Main Menu
+* 17 (Select Button) - Main Menu
 ### Category Menu
 * 0 (A Button) - Launch
 * 1 (B Button) - Back
@@ -81,7 +81,7 @@
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
 * 12 (Start Button) - Options
-* 13 (Select Button) - Main Menu
+* 17 (Select Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
@@ -96,8 +96,8 @@
 * 10 - D-Pad Left
 * 11 - D-Pad Right
 * 12 - Select Button
-* 13 - Start Button
-* 15 - L3 Button
+* 17 - Start Button
+* 13 - L3 Button
 * 16 - R3 Button
 * A0- - Left X Axis minus (Left)
 * A0+ - Left X Axis plus (Right)
