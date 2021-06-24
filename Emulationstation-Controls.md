@@ -54,7 +54,7 @@
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
 ***
-## Odroid Go Advaced
+## Odroid Go Advanced v1.1
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGA.png)
 ### Top Menu
 * 0 (A Button) - Select
