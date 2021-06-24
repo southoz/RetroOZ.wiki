@@ -59,9 +59,9 @@
 * 10 - D-Pad Left
 * 11 - D-Pad Right
 * 12 - Select Button
-* 17 - Start Button
 * 13 - L3 Button
 * 16 - R3 Button
+* 17 - Start Button
 * A0- - Left X Axis minus (Left)
 * A0+ - Left X Axis plus (Right)
 * A1- - Left Y Axis minus (Up)
