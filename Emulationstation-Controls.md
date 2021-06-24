@@ -11,8 +11,8 @@
 * 9 (D-Pad Down) - Down
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
-* 12 (Start Button) - Start Screensaver
-* 13 (Select Button) - Main Menu
+* 12 (Select Button) - Start Screensaver
+* 13 (Start Button) - Main Menu
 ### Category Menu
 * 0 (A Button) - Launch
 * 1 (B Button) - Back
@@ -26,8 +26,8 @@
 * 9 (D-Pad Down) - Down
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
-* 12 (Start Button) - Options
-* 13 (Select Button) - Main Menu
+* 12 (Select Button) - Options
+* 13 (Start Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
@@ -65,8 +65,8 @@
 * 9 (D-Pad Down) - Down
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
-* 12 (Start Button) - Start Screensaver
-* 17 (Select Button) - Main Menu
+* 12 (Select Button) - Start Screensaver
+* 17 (Start Button) - Main Menu
 ### Category Menu
 * 0 (A Button) - Launch
 * 1 (B Button) - Back
@@ -80,8 +80,8 @@
 * 9 (D-Pad Down) - Down
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
-* 12 (Start Button) - Options
-* 17 (Select Button) - Main Menu
+* 12 (Select Button) - Options
+* 17 (Start Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
@@ -115,8 +115,8 @@
 * 9 (D-Pad Down) - Down
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
-* 14 (Start Button) - Start Screensaver
-* 15 (Select Button) - Main Menu
+* 14 (Select Button) - Start Screensaver
+* 15 (Start Button) - Main Menu
 ### Category Menu
 * 0 (A Button) - Launch
 * 1 (B Button) - Back
@@ -130,8 +130,8 @@
 * 9 (D-Pad Down) - Down
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
-* 14 (Start Button) - Options
-* 15 (Select Button) - Main Menu
+* 14 (Select Button) - Options
+* 15 (Start Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
@@ -169,8 +169,8 @@
 * 9 (D-Pad Down) - Down
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
-* 12 (Start Button) - Start Screensaver
-* 13 (Select Button) - Main Menu
+* 12 (Select Button) - Start Screensaver
+* 13 (Start Button) - Main Menu
 ### Category Menu
 * 0 (A Button) - Launch
 * 1 (B Button) - Back
@@ -184,8 +184,8 @@
 * 9 (D-Pad Down) - Down
 * 10 (D-Pad Left) - Left
 * 11 (D-Pad Right) - Right
-* 12 (Start Button) - Options
-* 13 (Select Button) - Main Menu
+* 12 (Select Button) - Options
+* 13 (Start Button) - Main Menu
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
