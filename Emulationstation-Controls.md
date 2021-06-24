@@ -103,10 +103,6 @@
 * A0+ - Left X Axis plus (Right)
 * A1- - Left Y Axis minus (Up)
 * A1+ - Left Y Axis plus (Down)
-* A2- - Right X Axis minus (Left)
-* A2+ - Right X Axis plus (Right)
-* A3- - Right Y Axis minus (Up)
-* A3+ - Right Y Axis plus (Down)
 ***
 ## RGB10 Max - Native
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
