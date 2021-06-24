@@ -54,6 +54,60 @@
 * A3- - Right Y Axis minus (Up)
 * A3+ - Right Y Axis plus (Down)
 ***
+## Odroid Go Advaced
+![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGA.png)
+### Top Menu
+* 0 (A Button) - Select
+* 2 (X Button) - Random
+* 6 (L2 Button) - Page Up
+* 7 (R2 Button) - Page Down
+* 8 (D-Pad Up) - Up
+* 9 (D-Pad Down) - Down
+* 10 (D-Pad Left) - Left
+* 11 (D-Pad Right) - Right
+* 12 (Start Button) - Start Screensaver
+* 13 (Select Button) - Main Menu
+### Category Menu
+* 0 (A Button) - Launch
+* 1 (B Button) - Back
+* 2 (X Button) - Random
+* 3 (Y Button) - Favorite Toggle
+* 4 (L1 Button) - Previous Category
+* 5 (R2 Button) - Next Category
+* 6 (L2 Button) - Page Up
+* 7 (R2 Button) - Page Down
+* 8 (D-Pad Up) - Up
+* 9 (D-Pad Down) - Down
+* 10 (D-Pad Left) - Left
+* 11 (D-Pad Right) - Right
+* 12 (Start Button) - Options
+* 13 (Select Button) - Main Menu
+### General
+* 0 - B Button (Right)
+* 1 - A Button (Bottom)
+* 2 - X Button (Top)
+* 3 - Y Button (Left)
+* 4 - L1 Button
+* 5 - R1 Button
+* 6 - L2 Button
+* 7 - R2 Button
+* 8 - D-Pad Up
+* 9 - D-Pad Down
+* 10 - D-Pad Left
+* 11 - D-Pad Right
+* 12 - Select Button
+* 13 - Start Button
+* 15 - L3 Button
+* 16 - R3 Button
+* A0- - Left X Axis minus (Left)
+* A0+ - Left X Axis plus (Right)
+* A1- - Left Y Axis minus (Up)
+* A1+ - Left Y Axis plus (Down)
+* A2- - Right X Axis minus (Left)
+* A2+ - Right X Axis plus (Right)
+* A3- - Right Y Axis minus (Up)
+* A3+ - Right Y Axis plus (Down)
+***
 ## RGB10 Max - Native
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
 ### Top Menu
