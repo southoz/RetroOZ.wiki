@@ -24,7 +24,6 @@
 * 15 - Brightness Down
 * 16 - Brightness Up
 ### Hotkey - 17
-* 2 (XButton) - Sleep
 * 4 (L1 Button) - Performance Normal
 * 6 (L2 Button) - Performance Max
 * 5 (R2 Button) - Wifi On
