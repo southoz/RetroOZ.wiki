@@ -16,6 +16,7 @@
 * [3DO](https://github.com/southoz/RetroOZ/wiki/3do)
 * [Amiga CD32](https://github.com/southoz/RetroOZ/wiki/Amiga-CD32)
 ## Handhelds
+* [PSP](https://github.com/southoz/RetroOZ/wiki/PSP)
 ## Computer and Micros
 * [Amiga](https://github.com/southoz/RetroOZ/wiki/Amiga)
 * [Amstrad CPC](https://github.com/southoz/RetroOZ/wiki/Amstrad-CPC)
