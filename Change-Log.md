@@ -1,3 +1,16 @@
+### Update 0.49
+- Add support for "other device" controls in OGAGE Hotkey Daemon, Emulationstation, Retroarch and Retrorun.
+- Add retroarch32-wide-hex for Hex edited Widescreen Dreamcast games at 1.78 aspect ratio.
+- Add "Rescue" scripts for emulationstation settings, inputs and systems and Retroarch config and core configurations.
+- Update Retroarch and Retroarch32 to 1.9.3
+- Update Retroarch cores - easyrpg
+- Update Retroarch32 cores - flycast, flycast_rumble, handy
+- Update Retroarch and Retroarch32 save location to the content directory (existing saves will be moved to /roms and will need to be placed into the correct directory)
+- Update Atari Lynx Category to inlcude Retroarch32 Handy Core- fixes graphical issues
+- Update OpenBOR script to delete Paks folder on exit.
+- Update Rick Dangerous to work with Retroarch 1.9.3
+- Fix HalfLife black screen - Working on OGS but "Other Devices" may have issues.
+
 ### Update 0.48
 - Add retrorun32-wide for widescreen dreamcast. - thanks to Russ for the push in the right direction
 - Add English, Japanese, Spanish, French, German and Italian language options for retrorun32 and retrorun32-wide - thanks to Jetup
@@ -7,7 +20,6 @@
 - Update Blood Controls (finally) - special thanks to Jimfaker
 - Fix Sonic Ports performance issue after kernel update - thanks to carlospixel
 - Fix Fullscreen Volume Display
-
 
 ### Update 0.47
 - Fix Scummvm standalone not loading.
