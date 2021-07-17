@@ -1,10 +1,11 @@
 ### Images
-**RetroOZ WIP 0.48 - 2.27GB**
+**RetroOZ WIP 0.49 - 2.40GB**
 
-* Mega - https://mega.nz/file/QzIWHBQa#9pr83zKxlf59toRPs_bpAKq8j7y9Kg7AXaXXmOlvcLc 
-* Onedrive - TBA
+* Mega - https://mega.nz/file/k2oynYhB#Vcw5CR-kGfOmkdgui3BEtq586k6KIIaM4jvZmrT5efU 
+* Onedrive - https://1drv.ms/u/s!Ag5nl1V4mxXqhMFdPXruOV4JFjJA1A?e=4a0KU2
 
 ### Updates
+* 0.49 Update for 0.48 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=329452#p329452)
 * 0.48 Update for 0.47 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=329269#p329269)
 * 0.47 Update for 0.46 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=328920#p328920)
 * 0.46 Update for 0.45 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=328804#p328804)
