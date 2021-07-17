@@ -1,4 +1,4 @@
-# Controls - PPSSPP (SDL Version)
+# Controls - PPSSPP Standalone (SDL and GO Version)
 ***
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
