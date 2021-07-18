@@ -100,9 +100,12 @@
 * A0+ - Left X Axis plus (Right)
 * A1- - Left Y Axis minus (Up)
 * A1+ - Left Y Axis plus (Down)
-* A2- - Right X Axis minus (Left)
-* A2+ - Right X Axis plus (Right)
-* A3- - Right Y Axis minus (Up)
-* A3+ - Right Y Axis plus (Down)
+### Hotkeys in combination with 12 (Select)
+* 0 - Save Slot -
+* 1 - Save Slot +
+* 2 - PPSSPP Menu
+* 8 - Save State
+* 9 - Load State
+* 13 - Quit PPSSPP
 ### Buttons Definition
 Buttons are defined in gamecontrollerdb.txt that is unique between devices. The native menu button using the guide button has been disabled in favor of the same Select + X combination used in Retroarch.
