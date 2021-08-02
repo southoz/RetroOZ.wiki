@@ -3,7 +3,7 @@
 * [Change Log](https://github.com/southoz/RetroOZ/wiki/Change-Log)
 * [Device Hotkeys](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
 * [Options](https://github.com/southoz/RetroOZ/wiki/Options)
-* [Overclocking](https://github.com/southoz/RetroOZ/wiki/Overclock)
+* [Overclocking](https://github.com/southoz/RetroOZ/wiki/Overclocking)
 * [Event Code Mapping](https://github.com/southoz/RetroOZ/wiki/Linux-Event-code-Key-Mapping)
 ## Emulationstation
 * [Controls](https://github.com/southoz/RetroOZ/wiki/Emulationstation-Controls)
