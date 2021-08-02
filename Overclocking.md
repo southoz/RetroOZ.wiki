@@ -1,6 +1,8 @@
 # Overclocking
 ***
-To adjust the values within Windows edit the boot.ini file in the BOOT partition and change the value of `max_cpufreq=1296` to one of the following
+To adjust the values within Windows edit the boot.ini file in the BOOT partition 
+
+Change the value of `max_cpufreq=1296` to one of the following
 * 1296
 * 1368
 * 1416
