@@ -1,4 +1,4 @@
-# Overclocking
+# The Max CPU value change may prevent booting, causes crashes during gameplay or corrupt your SDCard.
 ***
 To adjust the values within Windows edit the boot.ini file in the BOOT partition 
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/boot.jpg)
