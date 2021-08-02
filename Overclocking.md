@@ -1,7 +1,7 @@
 # Overclocking
 ***
 To adjust the values within Windows edit the boot.ini file in the BOOT partition 
-
+![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/boot.jpg)
 Change the value of `max_cpufreq=1296` to one of the following
 * 1296
 * 1368
