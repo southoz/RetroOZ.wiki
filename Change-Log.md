@@ -1,3 +1,43 @@
+### Update 0.50
+- Add Support for OGA Version 1.1 in Emulationstation, Retroarch, Retroarch32, Retrorun, PPSSPP SDL, PPSSPP GO Branding, Volume and Brightness Controls.
+-- https://github.com/southoz/RetroOZ/wiki ... vanced-v11 - Sleep is hotkey plus X, sleep did not resume correctly during testing.
+-- Options -> Device -> Odroid Go Advanced v1.1
+- Add Clear Retroarch and Retroarch32 Core / Content directory configurations.
+- Add Retroarch and Retroarch32 Core / Content directory configurations rescue scripts.
+- Add Moonlight game streaming with support for Local Servers. https://github.com/moonlight-stream/moo ... etup-Guide
+- Add Show Favorites First to Game Collection Menu
+- Add VVVVVV Media Thanks to - Thanks to Cisko
+- Add Spanish Language extension to Emulationstation - Thanks to Baco and Cisko
+- Add Blood Controls Rescue Script.
+- Add CrocoDS as Amstrad CPC Core option.
+- Add Pokemonmini Emulation
+- Add Supervision Emulation
+- Add Atari Jaguar Emulation (Not really playable).
+- Add .dsk .DSK .cpc and .CPC as Amstrad CPC supported file type.
+- Add additional filetype to dosbox
+- Add /rom/tools as a symbolic link to /opt/system/Tools for external addons.
+- Add Enable and Disabled Retroarch logging under Advanced and moved logs to /roms/logs folder for easy access.
+- Add LZDoom rescue script
+- Add 351Files - Thanks to Christian
+- Add Mount USB (/mnt/usbdrive) to allow copying from USB with 351Files - Thanks to Christian
+- Update Retroarch and Retroarch32 cores location to point to ArkoOS core repository.
+- Update Plymouth text to RetroOZ for tools that scrape the value to id the distro.
+- Update OpenBor script - Thanks to Baco
+- Update Return to Castle Wolfenstein autoexec.cfg for increased brightness - Thanks to Musa
+- Update Retroarch and Retroarch to 1.9.5
+- Update PPSSPP SDL to 1.11.3 with new controller mapping - https://github.com/southoz/RetroOZ/wiki/PSP (reapply device to update).
+- Update PPSSPP GO with 30 FPS Hack and new controller mapping - https://github.com/southoz/RetroOZ/wiki/PSP (reapply device to update).
+- Update PPSSPP config and save folder location to /roms/psp/ppsspp a symbolic link is created in /home/odroid/.config to being it in line with ArkOS
+- Fix Retroarch32 save file and Retroarch save state location to the content folders (will move any new states and save from 0.49 to /roms).
+- Fix Emulationstation Systems rescue script - Thanks to Baco
+- Fix Deviloution - Needs to be run twice to start, will investigate.
+- Fix Some Emulationstation Translations missing in code - Thanks to Baco
+- Fix Brightness Displayed in Full-Screen Menu - Thanks to Baco
+- Fix Linux Journal filling the Linux partition (source of many issues).
+- Fix Retroarch32 Flycast Controller Type (reapply device to update).
+- Fix Quake Controls - Thanks to Plaidman (reapply device to update).
+- Fix Sleep for OGS and OGS Clone
+
 ### Update 0.49
 - Add support for "other device" controls in OGAGE Hotkey Daemon, Emulationstation, Retroarch and Retrorun.
 - Add retroarch32-wide-hex for Hex edited Widescreen Dreamcast games at 1.78 aspect ratio.
