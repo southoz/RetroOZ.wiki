@@ -24,3 +24,4 @@
 * [Amstrad CPC](https://github.com/southoz/RetroOZ/wiki/Amstrad-CPC)
 ## Ports
 * [Blood](https://github.com/southoz/RetroOZ/wiki/Blood)
+* [Streets of Rage Remake](https://github.com/southoz/RetroOZ/wiki/Streets-of-Rage-Remake)
