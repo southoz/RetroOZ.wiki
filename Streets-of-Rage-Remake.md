@@ -1,11 +1,13 @@
 # Install Instructions
-Obtain the Streets of Rage Remake 5.1 files and extract the following folders to the /roms/ports/sorr folder.
+Obtain the Streets of Rage Remake 5.1 files and extract the following to the /roms/ports/sorr folder.
 * /mod folder
 * /palettes folder
 * SorR.dat file
 ***
 # Controls
-***
+## General Controls 
+* Enter - Select / Pause
+* Escape - Exit / Back
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
 ### General
@@ -22,10 +24,6 @@ Obtain the Streets of Rage Remake 5.1 files and extract the following folders to
 * 11 - Right (D-Pad Right)
 * 12 - Escape (Select Button)
 * 13 - Enter (Start Button)
-### Hotkeys in combination with 14
-* 3 - Screenshot
-* 5 - Fast Forward (Toggle)
-* 7 - Pause (Toggle)
 ***
 ## Odroid Go Advanced v1.1
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGA.png)
