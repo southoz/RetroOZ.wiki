@@ -25,6 +25,10 @@ Obtain the Streets of Rage Remake 5.1 files and extract the following to the /ro
 * 11 - Right (D-Pad Right)
 * 12 - Escape (Select Button)
 * 13 - Enter (Start Button)
+* A0- - Left (Left X Axis minus)
+* A0+ - Right (Left X Axis plus)
+* A1- - Up (Left Y Axis minus)
+* A1+ - Down (Left Y Axis plus)
 ***
 ## Odroid Go Advanced v1.1
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGA.png)
@@ -42,6 +46,10 @@ Obtain the Streets of Rage Remake 5.1 files and extract the following to the /ro
 * 11 - Right (D-Pad Right)
 * 12 - Escape (Select Button)
 * 17 - Enter (Start Button)
+* A0- - Left (Left X Axis minus)
+* A0+ - Right (Left X Axis plus)
+* A1- - Up (Left Y Axis minus)
+* A1+ - Down (Left Y Axis plus)
 ***
 ## RGB10 Max - Native
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
@@ -59,6 +67,10 @@ Obtain the Streets of Rage Remake 5.1 files and extract the following to the /ro
 * 11 - Right (D-Pad Right)
 * 14 - Escape (Select Button)
 * 15 - Enter (Start Button)
+* A0- - Left (Left X Axis minus)
+* A0+ - Right (Left X Axis plus)
+* A1- - Up (Left Y Axis minus)
+* A1+ - Down (Left Y Axis plus)
 ***
 ## RGB10 Max - Top
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
@@ -76,3 +88,7 @@ Obtain the Streets of Rage Remake 5.1 files and extract the following to the /ro
 * 11 - Right (D-Pad Right)
 * 12 - Escape (Select Button)
 * 13 - Enter (Start Button)
+* A0- - Left (Left X Axis minus)
+* A0+ - Right (Left X Axis plus)
+* A1- - Up (Left Y Axis minus)
+* A1+ - Down (Left Y Axis plus)
