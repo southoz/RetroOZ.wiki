@@ -2,6 +2,7 @@
 Obtain the Linux Undertale files and place them in the  /roms/ports/undertale folder.
 * /assets folder
 * runner file
+[RetroGameCorps](https://retrogamecorps.com/2021/03/22/undertale-on-rg351p-rg351m/)
 ***
 # Controls
 ## Menu and Navigation
