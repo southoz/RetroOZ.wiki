@@ -3,6 +3,8 @@ Obtain the Streets of Rage Remake 5.1 files and extract the following to the /ro
 * /mod folder
 * /palettes folder
 * SorR.dat file
+
+Detailed Instructions - [RetroGameCorps](https://retrogamecorps.com/2021/08/08/guide-streets-of-rage-remix-on-rg351-devices/)
 ***
 # Controls
 ## Menu and Navigation
