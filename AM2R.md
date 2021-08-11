@@ -4,8 +4,8 @@ All Required Files are included.
 # Controls
 ## Menu and Navigation
 * Start - Start
-* Select - A Button
-* Back - B Button
+* Menu Accept - A Button
+* Menu Back - B Button
 * Move - D-Pad
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
