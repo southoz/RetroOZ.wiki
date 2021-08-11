@@ -23,6 +23,7 @@
 * [Amiga](https://github.com/southoz/RetroOZ/wiki/Amiga)
 * [Amstrad CPC](https://github.com/southoz/RetroOZ/wiki/Amstrad-CPC)
 ## Ports
+* [AM2R](https://github.com/southoz/RetroOZ/wiki/AM2R)
 * [Blood](https://github.com/southoz/RetroOZ/wiki/Blood)
 * [Streets of Rage Remake](https://github.com/southoz/RetroOZ/wiki/Streets-of-Rage-Remake)
 * [Undertale](https://github.com/southoz/RetroOZ/wiki/Undertale)
