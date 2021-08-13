@@ -1,6 +1,6 @@
 # Files
 ***
-Copy the following files to the ROMS \ports\Blood folder using Windows or /roms/ports/Blood using Linux or Winscp
+Copy the following files to the ROMS share `ports\Blood` folder using Windows or `/roms/ports/Blood` using Linux or Winscp
 ```
 BLOOD000.DEM
 BLOOD001.DEM
