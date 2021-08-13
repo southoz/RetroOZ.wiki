@@ -51,132 +51,106 @@ TILES017.ART
 VOXEL.DAT
 ```
 # Controls
-***
+## Menu and Navigation
+* Enter - Start
+* Back - Select
+* Move - D-Pad
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
-### General
-* 0 - B Button (Right)
-* 1 - A Button (Bottom)
-* 2 - X Button (Top)
-* 3 - Y Button (Left)
-* 4 - L1 Button
-* 5 - R1 Button
-* 6 - L2 Button
-* 7 - R2 Button
-* 8 - D-Pad Up
-* 9 - D-Pad Down
-* 10 - D-Pad Left
-* 11 - D-Pad Right
-* 12 - Select Button
-* 13 - Start Button
-* 15 - L3 Button
-* 16 - R3 Button
-* A0- - Left X Axis minus (Left)
-* A0+ - Left X Axis plus (Right)
-* A1- - Left Y Axis minus (Up)
-* A1+ - Left Y Axis plus (Down)
-* A2- - Right X Axis minus (Left)
-* A2+ - Right X Axis plus (Right)
-* A3- - Right Y Axis minus (Up)
-* A3+ - Right Y Axis plus (Down)
-### Hotkeys in combination with 12 (Select)
-* 0 - Save Slot -
-* 1 - Save Slot +
-* 2 - Menu
-* 3 - On Screen Keyboard
-* 4 - Rewind (Toggle)
-* 5 - Fast Forward (Toggle)
-* 6 - Slow Motion (Toggle)
-* 7 - Pause (Toggle)
-* 13 - Quit Retroarch
-* 14 - Show FPS
-* 15 - Take Screenshot
-* 16 - Load State
-* 17 - Save State
-* Menu Toggle 15 + 16
+### Game Controls
+* 0 - Jump(B Button)
+* 1 - Use / Open (A Button)
+* 2 - Duck (X Button)
+* 3 - Map(Y Button)
+* 4 - Attack (L1 Button)
+* 5 - Attack (R1 Button)
+* 6 - Autorun Off / On (L2 Button)
+* 7 - Next Weapon (R2 Button)
+* 8 - Up (D-Pad Up)
+* 9 - Down (D-Pad Down)
+* 10 - Left (D-Pad Left)
+* 11 - Right (D-Pad Right)
+* 12 - Escape (Select Button)
+* 13 - Enter (Start Button)
+* A0- - Strafe Left (Left X Axis minus)
+* A0+ - StrafeRight (Left X Axis plus)
+* A1- - Foward (Left Y Axis minus)
+* A1+ - Back(Left Y Axis plus)
+* A2- - Left (Right X Axis minus)
+* A2+ - Right (Right X Axis plus)
+* A3- - Up (Right Y Axis minus)
+* A3+ - Down (Right Y Axis plus)
+***
+## Odroid Go Advanced v1.1
+![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGA.png)
+### Game Controls
+* 0 - Jump(B Button)
+* 1 - Use / Open (A Button)
+* 2 - Duck (X Button)
+* 3 - Map(Y Button)
+* 4 - Attack (L1 Button)
+* 5 - Attack (R1 Button)
+* 6 - Autorun Off / On (L2 Button)
+* 7 - Next Weapon (R2 Button)
+* 8 - Up (D-Pad Up)
+* 9 - Down (D-Pad Down)
+* 10 - Left (D-Pad Left)
+* 11 - Right (D-Pad Right)
+* 12 - Escape (Select Button)
+* 17 - Enter (Start Button)
+* A0- - Strafe Left (Left X Axis minus)
+* A0+ - StrafeRight (Left X Axis plus)
+* A1- - Foward (Left Y Axis minus)
+* A1+ - Back(Left Y Axis plus)
 ***
 ## RGB10 Max - Native
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
-### General
-* 0 - B Button (Right)
-* 1 - A Button (Bottom)
-* 2 - X Button (Top)
-* 3 - Y Button (Left)
-* 4 - L1 Button
-* 5 - R1 Button
-* 6 - L2 Button
-* 7 - R2 Button
-* 8 - D-Pad Up
-* 9 - D-Pad Down
-* 10 - D-Pad Left
-* 11 - D-Pad Right
-* 14 - Select Button
-* 15 - Start Button
-* 16 - L3 Button
-* 17 - R3 Button
-* A0- - Left X Axis minus (Left)
-* A0+ - Left X Axis plus (Right)
-* A1- - Left Y Axis minus (Up)
-* A1+ - Left Y Axis plus (Down)
-* A2- - Right X Axis minus (Left)
-* A2+ - Right X Axis plus (Right)
-* A3- - Right Y Axis minus (Up)
-* A3+ - Right Y Axis plus (Down)
-### Hotkeys in combination with 14 (Select)
-* 0 - Save Slot -
-* 1 - Save Slot +
-* 2 - Menu
-* 3 - On Screen Keyboard
-* 4 - Rewind (Toggle)
-* 5 - Fast Forward (Toggle)
-* 6 - Slow Motion (Toggle)
-* 7 - Pause (Toggle)
-* 15 - Quit Retroarch
-* 12 - Show FPS
-* 13 - Take Screenshot
-* 16 - Load State
-* 17 - Save State
-* Menu Toggle 16 + 17
+### Game Controls
+* 0 - Jump(B Button)
+* 1 - Use / Open (A Button)
+* 2 - Duck (X Button)
+* 3 - Map(Y Button)
+* 4 - Attack (L1 Button)
+* 5 - Attack (R1 Button)
+* 6 - Autorun Off / On (L2 Button)
+* 7 - Next Weapon (R2 Button)
+* 8 - Up (D-Pad Up)
+* 9 - Down (D-Pad Down)
+* 10 - Left (D-Pad Left)
+* 11 - Right (D-Pad Right)
+* 14 - Menu (Select Button)
+* 15 - Enter (Start Button)
+* A0- - Strafe Left (Left X Axis minus)
+* A0+ - StrafeRight (Left X Axis plus)
+* A1- - Foward (Left Y Axis minus)
+* A1+ - Back(Left Y Axis plus)
+* A2- - Left (Right X Axis minus)
+* A2+ - Right (Right X Axis plus)
+* A3- - Up (Right Y Axis minus)
+* A3+ - Down (Right Y Axis plus)
 ***
 ## RGB10 Max - Top
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_RGB10_Max.png)
-### General
-* 0 - B Button (Right)
-* 1 - A Button (Bottom)
-* 2 - X Button (Top)
-* 3 - Y Button (Left)
-* 4 - L1 Button
-* 5 - R1 Button
-* 6 - L2 Button
-* 7 - R2 Button
-* 8 - D-Pad Up
-* 9 - D-Pad Down
-* 10 - D-Pad Left
-* 11 - D-Pad Right
-* 12 - Select Button
-* 13 - Start Button
-* 16 - L3 Button
-* 17 - R3 Button
-* A0- - Left X Axis minus (Left)
-* A0+ - Left X Axis plus (Right)
-* A1- - Left Y Axis minus (Up)
-* A1+ - Left Y Axis plus (Down)
-* A2- - Right X Axis minus (Left)
-* A2+ - Right X Axis plus (Right)
-* A3- - Right Y Axis minus (Up)
-* A3+ - Right Y Axis plus (Down)
-### Hotkeys in combination with 12 (Select)
-* 0 - Save Slot -
-* 1 - Save Slot +
-* 2 - Menu
-* 3 - On Screen Keyboard
-* 4 - Rewind (Toggle)
-* 5 - Fast Forward (Toggle)
-* 6 - Slow Motion (Toggle)
-* 7 - Pause (Toggle)
-* 13 - Quit Retroarch
-* 14 - Show FPS
-* 15 - Take Screenshot
-* 16 - Load State
-* 17 - Save State
-* Menu Toggle 16 + 17
+### Game Controls
+* 0 - Jump(B Button)
+* 1 - Use / Open (A Button)
+* 2 - Duck (X Button)
+* 3 - Map(Y Button)
+* 4 - Attack (L1 Button)
+* 5 - Attack (R1 Button)
+* 6 - Autorun Off / On (L2 Button)
+* 7 - Next Weapon (R2 Button)
+* 8 - Up (D-Pad Up)
+* 9 - Down (D-Pad Down)
+* 10 - Left (D-Pad Left)
+* 11 - Right (D-Pad Right)
+* 12 - Menu (Select Button)
+* 13 - Enter (Start Button)
+* A0- - Strafe Left (Left X Axis minus)
+* A0+ - StrafeRight (Left X Axis plus)
+* A1- - Foward (Left Y Axis minus)
+* A1+ - Back(Left Y Axis plus)
+* A2- - Left (Right X Axis minus)
+* A2+ - Right (Right X Axis plus)
+* A3- - Up (Right Y Axis minus)
+* A3+ - Down (Right Y Axis plus)
