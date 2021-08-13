@@ -55,6 +55,7 @@ VOXEL.DAT
 * Enter - Start
 * Back - Select
 * Move - D-Pad
+* Exit Game - Select + Start
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
 ### Game Controls
