@@ -8,10 +8,12 @@ Detailed Instructions - [RetroGameCorps](https://retrogamecorps.com/2021/03/22/u
 # Controls
 ## Menu and Navigation
 * L1 - Center Screen (OGS and RGB10Max)
-* Select / Start - Hold to Exit
-* 0 - Confirm (B Button)
-* 1 - Cancel (A Button)
+
+* Confirm - B Button
+* Cancel - A Button
 * Move - D-Pad / Left Analogue Stick
+* Select or  Start - Hold to Exit
+* Force Exit Game - Select + Start
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
 ### Game Controls
