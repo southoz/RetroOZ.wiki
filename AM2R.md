@@ -7,6 +7,7 @@ All Required Files are included.
 * Menu Accept - A Button
 * Menu Back - B Button
 * Move - D-Pad
+* Exit Game - Select + Start
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
 ### Game Controls
