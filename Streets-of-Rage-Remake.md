@@ -11,6 +11,7 @@ Detailed Instructions - [RetroGameCorps](https://retrogamecorps.com/2021/08/08/g
 * Enter - Select / Pause
 * Escape - Exit / Back
 * Move - D-Pad
+* Exit Game - Select + Start
 ## Odroid Go Super
 ![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
 ### Game Controls
