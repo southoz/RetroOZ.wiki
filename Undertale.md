@@ -8,7 +8,6 @@ Detailed Instructions - [RetroGameCorps](https://retrogamecorps.com/2021/03/22/u
 # Controls
 ## Menu and Navigation
 * L1 - Center Screen (OGS and RGB10Max)
-
 * Confirm - B Button
 * Cancel - A Button
 * Move - D-Pad / Left Analogue Stick
