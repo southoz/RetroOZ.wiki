@@ -1,3 +1,5 @@
+RetroOZ for OGS, OGA and RGB10Max
+
 ### Images
 **RetroOZ WIP 0.50 - 2.53GB**
 
