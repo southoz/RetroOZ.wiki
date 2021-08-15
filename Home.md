@@ -31,7 +31,7 @@
 * Bezels for Console and HandHeld Retroarch Cores
 * Shaders for Handheld Retroarch Cores
 * Retrorun32 and Retrorun bit for Dreamcast, Atomiswave, Naomi, N64 and Saturn. Dreamcast widescreen hacks and cheats.
-* Netplay compatible with ArkOS (Use ArkOS as host)
+* Netplay compatible (Be sure to set joystick number if you are player 2+)
 
 ### Sources
 * OtherCrashOverride - [url]https://github.com/OtherCrashOverride[/url]
