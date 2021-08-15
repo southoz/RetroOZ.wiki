@@ -58,30 +58,8 @@ In General, most of the requirements and instructions are the same as ArkOS. I r
  - Christians Wiki - https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information
 
 
-### The List
-* Move Sleep from SDL 13 to SDL 12
-* Skyscraper Support 
-* PPSSPP Go Controls and PPSSPP Controls in General. - https://forum.odroid.com/viewtopic.php?p=326851&sid=e0dbf4514a350952b99880ac90843c60#p326851
-* Swap LZDoom select and cancel menu buttons.
-* Map DPad to Left Stick in BOR.
-* Update Retroarch to 1.9.1/3
-* OTA Updates
-* File Manager - DingusCommander compiled with controls popup menu not being displayed
-* Web Interface
-* Save game locations.
-
-### Under Review
-* Add Rom hacks to emulationstation (Suggestion is to use categories and manually inject hacks).
-> * Genesis Hacks
-> * Gameboy Hacks
-> * Gameboy Color Hacks
-> * Gamegear Hacks
-> * Gameboy Advance Hacks
-> * Nintendo NES Hacks
-> * SNES Hacks 
-
 ### Issues
-* When there is a large number of video snaps there will be a few second pause on boot as there are indexed for the screensaver
+* When there is a large number of video snaps there will be a 10 to 30 second pause on boot as there are indexed for the screensaver
 * Rare- No Audio  (restart emulation)
 * Rare - Plymouth continue in background after emulationstation has loaded - generally caused by disk scans
 * Bug with the realtek rtl8821CU driver - [url]https://github.com/brektrou/rtl8821CU/issues/23[/url] - Tripped using a wireless mesh with a Single SSID and multiple BBSIDs (reboot)
