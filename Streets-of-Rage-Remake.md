@@ -1,5 +1,5 @@
 # Install Instructions
-Obtain the Streets of Rage Remake 5.1 files and extract the following to the /roms/ports/sorr folder.
+Obtain the [Streets of Rage Remake 5.2](https://sorr.forumotion.net/t838-new-streets-of-rage-remake-v5-2-download-and-info) files and extract the following to the /roms/ports/sorr folder.
 * `/mod` folder
 * `/palettes` folder
 * `SorR.dat` file
