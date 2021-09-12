@@ -7,6 +7,7 @@ RetroOZ for OGS, OGA and RGB10Max
 * Onedrive - https://1drv.ms/u/s!Ag5nl1V4mxXqhMJenNThCHVJuy4Ylw?e=goStLR
 
 ### Updates
+* 0.51 Update for 0.50 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=335114#p335114)
 * 0.50 Update for 0.49 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=332827#p332827)
 * 0.49 Update for 0.48 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=329452#p329452)
 * 0.48 Update for 0.47 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=329269#p329269)
