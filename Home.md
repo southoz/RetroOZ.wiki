@@ -3,7 +3,7 @@ RetroOZ for OGS, OGA and RGB10Max
 ### Images
 **RetroOZ WIP 0.51 - 2.53GB**
 
-* Mega - TBA
+* Mega - https://mega.nz/file/AqBihJBa#Y33bPBt1Mni67gIvyiwYoKk5v4DxPdYKx7e-fqRCUxc
 * Onedrive - TBA
 
 ### Updates
