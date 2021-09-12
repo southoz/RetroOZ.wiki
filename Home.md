@@ -4,7 +4,7 @@ RetroOZ for OGS, OGA and RGB10Max
 **RetroOZ WIP 0.51 - 2.53GB**
 
 * Mega - https://mega.nz/file/AqBihJBa#Y33bPBt1Mni67gIvyiwYoKk5v4DxPdYKx7e-fqRCUxc
-* Onedrive - TBA
+* Onedrive - https://1drv.ms/u/s!Ag5nl1V4mxXqhMMixqiRHk5mz3ZjyQ?e=jzLS8i
 
 ### Updates
 * 0.51 Update for 0.50 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=335114#p335114)
