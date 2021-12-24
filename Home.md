@@ -8,7 +8,7 @@ RetroOZ for OGS, OGA and RGB10Max
 * Mega - https://mega.nz/file/AqBihJBa#Y33bPBt1Mni67gIvyiwYoKk5v4DxPdYKx7e-fqRCUxc
 * Onedrive - https://1drv.ms/u/s!Ag5nl1V4mxXqhMMixqiRHk5mz3ZjyQ?e=jzLS8i
 
-* 0.52 Beta Update for 0.51
+**RetroOZ 0.52 Beta Update for 0.51
 * Mega - https://mega.nz/file/s3o2gS4B#gRJ3jep-uvP0y6xNdyL9jUezaR58dfuInKEDpOph11U
 
 ### Updates
