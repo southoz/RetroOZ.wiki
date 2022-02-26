@@ -1,7 +1,7 @@
 # RetroOZ for OGS, OGA, RGB10Max and RGB10Max2
 
 Thanks to:
-* Baco for his work on ES and his kernel tweaks
+* Baco for his work on EmulationStation and his kernel tweaks
 * Christian for his work on ArkOS and Portmaster
 * DiegoFnz for his work on the RGB10Max 2
 * Johnny on Flame for his work on Portmaster
@@ -14,14 +14,15 @@ Thanks to:
 * Mega - TBA
 * Onedrive - TBA
 
-### Legacy Images (No upgrade path due to change of Filesystem from FAT32 to exFAT
+### Legacy Images 
+Note - No upgrade path due to change of Filesystem from FAT32 to exFAT
 * [RetroOZ WIP 0.51 - 16GB Image 4.53GB](https://mega.nz/file/9iI3GaYb#HPC40rnGe_gUWGIhE5ep_Sg3Nw8nLn2S2WKdwDfpJfA)
 **RetroOZ WIP 0.51 - 2.53GB**
 * Mega - https://mega.nz/file/AqBihJBa#Y33bPBt1Mni67gIvyiwYoKk5v4DxPdYKx7e-fqRCUxc
 * Onedrive - https://1drv.ms/u/s!Ag5nl1V4mxXqhMMixqiRHk5mz3ZjyQ?e=jzLS8i
 
 ### Legacy Updates
-* 0.52 Beta Update for 0.51 - https://mega.nz/file/s3o2gS4B#gRJ3jep-uvP0y6xNdyL9jUezaR58dfuInKEDpOph11U
+* 0.52 Beta Update for 0.51 - https://mega.nz/file/07Jk0DSI#r2fPtD6YSgGZqyxvIabRJVdzKLjfOEk_bMRi0NPjgFY
 * 0.51 Update for 0.50 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=335114#p335114)
 * 0.50 Update for 0.49 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=332827#p332827)
 * 0.49 Update for 0.48 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=329452#p329452)
