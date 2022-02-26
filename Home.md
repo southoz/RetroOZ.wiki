@@ -1,14 +1,26 @@
-RetroOZ for OGS, OGA and RGB10Max
+# RetroOZ for OGS, OGA, RGB10Max and RGB10Max2
+
+Thanks to:
+* Baco for his work on ES and his kernel tweaks
+* Christian for his work on ArkOS and Portmaster
+* DiegoFnz for his work on the RGB10Max 2
+* Johnny on Flame for his work on Portmaster
+* OtherCrashOverride for the Base OS
+* Slaminger for his work on TheRA
+* Russ and Chicken for the great videos! [Onions are awesome!](https://retrogamecorps.com/)
 
 ### Images
-**RetroOZ WIP 0.51 - 16GB Image (recommended) 4.53GB
-* Mega - https://mega.nz/file/9iI3GaYb#HPC40rnGe_gUWGIhE5ep_Sg3Nw8nLn2S2WKdwDfpJfA
+**RetroOZ WIP 0.60 - 4.33GB**
+* Mega - TBA
+* Onedrive - TBA
 
+### Legacy Images (No upgrade path due to change of Filesystem from FAT32 to exFAT
+* [RetroOZ WIP 0.51 - 16GB Image 4.53GB](https://mega.nz/file/9iI3GaYb#HPC40rnGe_gUWGIhE5ep_Sg3Nw8nLn2S2WKdwDfpJfA)
 **RetroOZ WIP 0.51 - 2.53GB**
 * Mega - https://mega.nz/file/AqBihJBa#Y33bPBt1Mni67gIvyiwYoKk5v4DxPdYKx7e-fqRCUxc
 * Onedrive - https://1drv.ms/u/s!Ag5nl1V4mxXqhMMixqiRHk5mz3ZjyQ?e=jzLS8i
 
-### Updates
+### Legacy Updates
 * 0.52 Beta Update for 0.51 - https://mega.nz/file/s3o2gS4B#gRJ3jep-uvP0y6xNdyL9jUezaR58dfuInKEDpOph11U
 * 0.51 Update for 0.50 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=335114#p335114)
 * 0.50 Update for 0.49 [Odroid Forum](https://forum.odroid.com/viewtopic.php?p=332827#p332827)
@@ -30,7 +42,7 @@ RetroOZ for OGS, OGA and RGB10Max
 
 ### Features
 * Platform and Ports similar to ArkOS
-* FAT32 Partition (expands on First boot after being prompted, can take a few minutes) 
+* exFAT Partition (expands on First boot after being prompted, can take a few minutes) 
 * Overclocking up to 1512Mhz [url]https://forum.odroid.com/viewtopic.php?p=326429#p326429[/url]
 * Additional Wireless Adapter Support 
 * RetroOZ Synthwave Retro Theme
@@ -40,6 +52,7 @@ RetroOZ for OGS, OGA and RGB10Max
 * Netplay compatible (Be sure to set joystick number if you are player 2+)
 
 ### Sources
+* Baco - [url]https://github.com/OtherCrashOverride[/url]
 * OtherCrashOverride - [url]https://github.com/OtherCrashOverride[/url]
 * Hard Kernel - [url]https://github.com/hardkernel[/url]
 * christianhaitian - [url]https://github.com/christianhaitian[/url]
