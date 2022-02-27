@@ -1,6 +1,7 @@
 ## General
 * [Home](https://github.com/southoz/RetroOZ/wiki)
 * [Change Log](https://github.com/southoz/RetroOZ/wiki/Change-Log)
+* [Legacy Images](https://github.com/southoz/RetroOZ/wiki/Legacy-Images)
 * [Device Hotkeys](https://github.com/southoz/RetroOZ/wiki/Hotkeys)
 * [Options](https://github.com/southoz/RetroOZ/wiki/Options)
 * [Overclocking](https://github.com/southoz/RetroOZ/wiki/Overclocking)
