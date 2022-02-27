@@ -16,10 +16,10 @@ Thanks to:
 
 ### Legacy Images 
 Note - No upgrade path due to change of Filesystem from FAT32 to exFAT
-[RetroOZ WIP 0.51 - 16GB Image 4.53GB](https://mega.nz/file/9iI3GaYb#HPC40rnGe_gUWGIhE5ep_Sg3Nw8nLn2S2WKdwDfpJfA)
-RetroOZ WIP 0.51 - 2.53GB**
-* Mega - https://mega.nz/file/AqBihJBa#Y33bPBt1Mni67gIvyiwYoKk5v4DxPdYKx7e-fqRCUxc
-* Onedrive - https://1drv.ms/u/s!Ag5nl1V4mxXqhMMixqiRHk5mz3ZjyQ?e=jzLS8i
+* [RetroOZ WIP 0.51 - 16GB Image 4.53GB](https://mega.nz/file/9iI3GaYb#HPC40rnGe_gUWGIhE5ep_Sg3Nw8nLn2S2WKdwDfpJfA)
+* RetroOZ WIP 0.51 - 2.53GB**
+> * Mega - https://mega.nz/file/AqBihJBa#Y33bPBt1Mni67gIvyiwYoKk5v4DxPdYKx7e-fqRCUxc
+> * Onedrive - https://1drv.ms/u/s!Ag5nl1V4mxXqhMMixqiRHk5mz3ZjyQ?e=jzLS8i
 
 ### Legacy Updates
 * 0.52 Beta Update for 0.51 - https://mega.nz/file/07Jk0DSI#r2fPtD6YSgGZqyxvIabRJVdzKLjfOEk_bMRi0NPjgFY
