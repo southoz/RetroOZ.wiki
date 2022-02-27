@@ -4,7 +4,7 @@ Thanks to:
 * Baco for his work on EmulationStation and his kernel tweaks
 * Christian for his work on ArkOS and Portmaster
 * DiegoFnz for his work on the RGB10Max 2
-* Johnny on Flame for his work on Portmaster
+* Johnny on Flame for his work on Portmaster and SDL
 * OtherCrashOverride for the Base OS
 * Slaminger for his work on TheRA
 * Russ and Chicken for the great videos! [Onions are awesome!](https://retrogamecorps.com/)
