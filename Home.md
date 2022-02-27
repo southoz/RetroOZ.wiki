@@ -26,17 +26,17 @@ Thanks to:
 * Netplay compatible (Be sure to set joystick number if you are player 2+)
 
 ### Sources
-* Baco - [url]https://github.com/OtherCrashOverride[/url]
-* OtherCrashOverride - [url]https://github.com/OtherCrashOverride[/url]
-* Hard Kernel - [url]https://github.com/hardkernel[/url]
-* christianhaitian - [url]https://github.com/christianhaitian[/url]
-* slaaminger - [url]https://github.com/slaminger[/url]
-* Kris Henriksen - [url]https://github.com/krishenriksen[/url]
-* mupen64plus - [url]https://github.com/mupen64plus[/url]
-* ScummVM - [url]https://github.com/scummvm[/url]
-* Rubberduckycooly - [url]https://github.com/Rubberduckycooly/[/url]
-* yquake2 - [url]https://github.com/yquake2/yquake2[/url]
-* Synthwave Music - Gravity - [url]https://www.youtube.com/watch?v=D8gHFd1Slfo&t=485s[/url]
+* Baco - https://github.com/Baco
+* OtherCrashOverride - https://github.com/OtherCrashOverride
+* Hard Kernel - https://github.com/hardkernel
+* christianhaitian - https://github.com/christianhaitian
+* slaaminger - https://github.com/slaminger
+* Kris Henriksen - https://github.com/krishenriksen
+* mupen64plus - https://github.com/mupen64plus
+* ScummVM - https://github.com/scummvm
+* Rubberduckycooly - https://github.com/Rubberduckycooly
+* yquake2 - https://github.com/yquake2/yquake2
+* Synthwave Music - Gravity - https://www.youtube.com/watch?v=D8gHFd1Slfo&t=485s
 
 *Note the majority of the software is compiled modified with the adaption of the go2 library display headers provided by OtherCrashOverride - https://github.com/OtherCrashOverride/libgo2
 
@@ -52,7 +52,6 @@ In General, most of the requirements and instructions are the same as ArkOS. I r
 
 
 ### Issues
-* When there is a large number of video snaps there will be a 10 to 30 second pause on boot as there are indexed for the screensaver
 * Rare- No Audio  (restart emulation)
-* Rare - Plymouth continue in background after emulationstation has loaded - generally caused by disk scans
+* Rare - Plymouth continue in the background after emulationstation has loaded - generally caused by disk scans
 * Bug with the realtek rtl8821CU driver - [url]https://github.com/brektrou/rtl8821CU/issues/23[/url] - Tripped using a wireless mesh with a Single SSID and multiple BBSIDs (reboot)
