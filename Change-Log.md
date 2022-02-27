@@ -1,3 +1,19 @@
+### Update 0.60
+- Change ROMs partition from FAT32 to exFAT.
+- Update Emulationstation to 2.10.15.2
+- Fix missing Retroarch assets
+
+### Update 0.52
+- Update Emuationstation to 2.10.14.1 - Thanks to Baco
+- Fix ogage reference in device profile
+- Update Retroarch to latest 1.10 - Be sure to update the assets Emulators -> retroarch -> Online Updater -> Update Assets
+- Update SDL2 64 and 32 bit to 2.0.16 thanks to Johnnyflame
+- Fix pcenginecd folder name
+- Add m3u to Sharp X68000 in es_systems.cfg
+- Add Standalone Saturn Emulator thanks to Christian Shanti and Baco for the packaging
+- Fixed control scheme and thanks to new kernel and tdb by DiegoFnz - Thanks Baco for keeping on top of the changes and letting me know about the script issues
+- Moonlight Steam example was blank regenerated from Geforce Experience connection
+
 ### Update 0.50
 - Add Support for OGA Version 1.1 in Emulationstation, Retroarch, Retroarch32, Retrorun, PPSSPP SDL, PPSSPP GO Branding, Volume and Brightness Controls.
 -- https://github.com/southoz/RetroOZ/wiki ... vanced-v11 - Sleep is hotkey plus X, sleep did not resume correctly during testing.
