@@ -1,6 +1,7 @@
 ### Update 0.60
 - Change ROMs partition from FAT32 to exFAT.
 - Update Emulationstation to 2.10.15.2
+- Update Retroarch Cores
 - Fix missing Retroarch assets
 
 ### Update 0.52
