@@ -20,26 +20,26 @@
 - Add exFat support
 - Add Super Game Boy Support
 - Add Streets of Rage Remake - Thanks to Christian
--- Wiki Page https://github.com/southoz/RetroOZ/wiki/Streets-of-Rage-Remake
--- Controls are device-dependent- Reads device variable to set the oga_controls controller type
--- Updated binary tested with 5.2 rev 550 files for best performance, see wiki for details.
+> - Wiki Page https://github.com/southoz/RetroOZ/wiki/Streets-of-Rage-Remake
+> - Controls are device-dependent- Reads device variable to set the oga_controls controller type
+> - Updated binary tested with 5.2 rev 550 files for best performance, see wiki for details.
 - Add Undertale - Thanks to Anberports
--- Wiki Page https://github.com/southoz/RetroOZ/wiki/Undertale
--- Controls are device dependant - Reads device variable to set the oga_controls controller type
+> - Wiki Page https://github.com/southoz/RetroOZ/wiki/Undertale
+> - Controls are device dependant - Reads device variable to set the oga_controls controller type
 - Add Duke II (RigelEngine) - Thanks to jimfaker and lethal_guitar
--- Shareware Version included see https://github.com/lethal-guitar/RigelEngine[/b]
+> - Shareware Version included see https://github.com/lethal-guitar/RigelEngine
 - Update Emuationstation to 2.10.8.1 - Thanks to Baco
 - Update Blood to use new oga_controls - https://github.com/southoz/RetroOZ/wiki/Blood
 - Update and move to Tools USB Mount and Unmount scripts with support for multiple partitions - Thanks to Baco
-- Update Retroarch to latest 1.9.8
+- Update Retroarch to the latest 1.9.8
 - Update Retrorun to include Reicast deadzone and add OGA v1.1 version with Start on Key 17
 - Update Timezone script - Thanks to Baco
 - Fix AM2R Controls - https://github.com/southoz/RetroOZ/wiki/AM2R
 - Fix Amiberry and update to ArkOS amiberry script - Thanks to Christian
 - Fix Nintendo Entertainment System and Gameboy Advance in es_systems.cfg
 - Fix oga_controls to support
--- joystick drift and support reading of retrooz device variable.
--- exit via select and start hotkeys
+> - joystick drift and support reading of retrooz device variable.
+> - exit via select and start hotkeys
 - Fix OGS L3 and R3 mapping.
 - Fix OGS PPSSPP SDL Key mapping.
 - Fix Sonic CD Port speed with SDL Library
