@@ -17,7 +17,7 @@ Thanks to:
 ### Features
 * Platform and Ports similar to ArkOS
 * exFAT Partition (expands on First boot after being prompted, can take a few minutes) 
-* [Overclocking up to 1512Mhz](https://forum.odroid.com/viewtopic.php?p=326429#p326429)
+* [Overclocking up to 1512Mhz](https://github.com/southoz/RetroOZ/wiki/Overclocking)
 * Additional Wireless Adapter Support 
 * RetroOZ Synthwave Retro Theme
 * Bezels for Console and HandHeld Retroarch Cores
