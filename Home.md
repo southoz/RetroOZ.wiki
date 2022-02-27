@@ -1,4 +1,5 @@
 # RetroOZ for OGS, OGA, RGB10Max and RGB10Max2
+![RetroOZ](https://user-images.githubusercontent.com/20381196/155868200-7a5c8369-ce02-4328-8565-578891520a8e.png)
 
 Thanks to:
 * Baco for his work on EmulationStation and his kernel tweaks
