@@ -10,7 +10,7 @@ Thanks to:
 * Russ and Chicken for the great videos! [Onions are awesome!](https://retrogamecorps.com/)
 
 ### Images
-**RetroOZ WIP 0.60 - 4.33GB**
+**RetroOZ WIP 0.60 - 5.2GB**
 * Mega - TBA
 * Onedrive - TBA
 
